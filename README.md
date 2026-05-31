@@ -10,9 +10,9 @@ The design supports instruction fetch, decode, execution, memory access, and wri
 
 ## Team Members
 
-Aaisha Nadeem
-Arfa Riaz
-Qurat ul Ain
+* Aaisha Nadeem
+* Arfa Riaz
+* Qurat ul Ain
 
 ---
 
