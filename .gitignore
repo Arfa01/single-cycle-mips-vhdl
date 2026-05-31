@@ -1,0 +1,10 @@
+output_files/
+db/
+incremental_db/
+output_files/
+simulation/
+*.bak
+*.vwf
+*.qws
+*.qsf
+*.rpt
